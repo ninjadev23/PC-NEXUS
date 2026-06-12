@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-portal-green: #52ff33;
+  --color-portal-dark: #0a1f0a;
+  --color-space-black: #0b0c10;
+  --color-glass-dark: rgba(11, 12, 16, 0.7);
+  --color-glass-light: rgba(82, 255, 51, 0.1);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-space-black);
+    color: #c5c6c7;
+    background-image: url('/portal_background_1780810310100.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: rgba(11, 12, 16, 0.5);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(82, 255, 51, 0.5);
+    border-radius: 4px;
+    border: 1px solid rgba(82, 255, 51, 0.2);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(82, 255, 51, 0.8);
+  }
+}
+
+@layer components {
+  .glass-panel {
+    background: var(--color-glass-dark);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--color-glass-light);
+    border-radius: 1rem;
+  }
+  .portal-text {
+    color: var(--color-portal-green);
+    text-shadow: 0 0 10px rgba(82, 255, 51, 0.5);
+  }
+}
